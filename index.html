@@ -1,11 +1,116 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Privacy Policy Page</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AudioSync Privacy Policy</title>
+<style>
+  :root {
+    --bg: #fbf7ee;
+    --text: #2a261c;
+    --muted: #5f5846;
+    --accent: #8a5a12;
+    --rule: #ddd3bd;
+    --card: #f2ebdb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #232019;
+      --text: #f1e9d6;
+      --muted: #b9ae94;
+      --accent: #d9a85b;
+      --rule: #4a4437;
+      --card: #2d291f;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.65 Georgia, "Times New Roman", serif;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 20px 72px; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 4px; }
+  h2 { font-size: 1.25rem; margin: 2.2em 0 0.4em; padding-top: 0.6em; border-top: 1px solid var(--rule); }
+  p, li { margin: 0.6em 0; }
+  ul { padding-left: 1.3em; }
+  .meta { color: var(--muted); margin: 0 0 1.6em; }
+  .summary { background: var(--card); border-left: 4px solid var(--accent); padding: 4px 18px; border-radius: 6px; }
+  a { color: var(--accent); }
+  strong { font-weight: 700; }
+</style>
 </head>
 <body>
-    <h1>Privacy Policy</h1>
-    <p>This is to state clearly and concisely that: all books, audio, and listening progress stay on-device. No data collected/shared, since everything is local</p>
+<main>
+
+<h1>AudioSync Privacy Policy</h1>
+<p class="meta">Effective date: December 20, 2026</p>
+
+<div class="summary">
+  <p><strong>In short:</strong> AudioSync does not collect, store on a server, sell or share your personal information. There are no accounts, no ads and no analytics. Your books, audio files and reading progress stay on your phone.</p>
+</div>
+
+<p>This policy explains how the AudioSync app for Android (package name <code>com.dararocks.AudioSync</code>, "AudioSync", "ReadAloud", "we", "the app") handles information. AudioSync is published by <strong>Olufemi Oluwadara</strong>.</p>
+
+<h2>1. Information we collect</h2>
+<p>We do not collect any personal information. In particular, the app does not:</p>
+<ul>
+  <li>ask you to create an account or sign in;</li>
+  <li>collect your name, email address, phone number, location, contacts or device identifiers;</li>
+  <li>include advertising, analytics, tracking or crash-reporting tools;</li>
+  <li>send your books, audio, text, recordings or reading progress to us or to anyone else.</li>
+</ul>
+<p>We do not operate a server that receives data from the app.</p>
+
+<h2>2. Files and content on your device</h2>
+<p>AudioSync lets you add your own audio files (such as MP3 audiobooks) and book text (such as PDF, text or other documents). The app can only read files you choose with your device's file picker.</p>
+<ul>
+  <li>The files you add, the text taken from them, your reading position, and the sync information the app creates are stored in the app's private storage on your device.</li>
+  <li>This information is not uploaded anywhere. Other apps cannot read it.</li>
+  <li>You can remove a book in the app at any time. Uninstalling the app deletes everything it stored.</li>
+</ul>
+
+<h2>3. Automatic sync and speech recognition</h2>
+<p>The automatic sync feature lines up the book text with the audio by listening to short parts of the audio. This speech recognition runs <strong>entirely on your device</strong>, using a small speech model that is stored on your phone. Your audio is never sent to a server for this. The app does not use the microphone for this feature; it only processes audio files you have added.</p>
+
+<h2>4. Internet connections the app makes</h2>
+<p>AudioSync works offline. It makes network requests only in these cases:</p>
+<ul>
+  <li><strong>Speech model download.</strong> The first time you use automatic sync (or the sync test screen), the app downloads a speech-recognition model file (about 32 MB) from Hugging Face (<code>huggingface.co</code>). This is a plain file download. We send no personal information, but like any website, Hugging Face can see the IP address and basic technical details of the request. See <a href="https://huggingface.co/privacy">Hugging Face's privacy policy</a>.</li>
+  <li><strong>Optional book catalog.</strong> If you use the feature that adds public-domain books from an online catalog, the app downloads the catalog and the book files you pick from a static file host. The host can see the IP address and the files requested, as any web server can. The app sends no account or personal information.</li>
+  <li><strong>Links.</strong> If you tap a link that opens in a browser, that website's own privacy policy applies.</li>
+</ul>
+
+<h2>5. Permissions the app uses</h2>
+<ul>
+  <li><strong>Foreground service (media playback) and notifications for playback.</strong> These keep audio playing and show playback controls when the screen is off or the app is in the background.</li>
+  <li><strong>Modify audio settings.</strong> Used for audio playback features such as volume boost.</li>
+  <li><strong>Internet access.</strong> Used only for the downloads described in section 4.</li>
+</ul>
+<p>The app does not request access to your microphone, camera, location, contacts or your full device storage.</p>
+
+<h2>6. Sharing with third parties</h2>
+<p>We do not sell, rent or share your information with third parties, because we do not have it. The only third parties involved are the hosts that serve the downloads in section 4.</p>
+
+<h2>7. Children's privacy</h2>
+<p>AudioSync is not directed at children under 13, and we do not knowingly collect information from anyone, including children.</p>
+
+<h2>8. Data retention and your choices</h2>
+<p>Because everything stays on your device, you are in control. You can delete any book inside the app, clear the app's storage in Android settings, or uninstall the app to remove all of its data. There is nothing for us to delete on a server.</p>
+
+<h2>9. Security</h2>
+<p>Your content is kept in the app's private storage, which Android protects from other apps. Downloads use secure (HTTPS) connections.</p>
+
+<h2>10. Content you add</h2>
+<p>You are responsible for having the right to use the audio and text you add to the app. AudioSync does not upload or distribute your content.</p>
+
+<h2>11. Changes to this policy</h2>
+<p>If the app's data practices change (for example, if a feature is added that sends data off your device), we will update this policy and the effective date above, and update the app's Google Play data safety information to match.</p>
+
+<h2>12. Contact</h2>
+<p>If you have questions about this policy, contact us at <a href="mailto:olufemioluwadara@gmail.com">olufemioluwadara@gmail.com</a>.</p>
+
+</main>
 </body>
 </html>
